@@ -1,0 +1,43 @@
+.site-header{
+  height: 100px;
+  width: 100%;
+  position: fixed;
+  padding: 0 30px;
+  background-color: white;
+}
+
+.logo{
+  float: left;
+  font-size: 22px;
+  letter-spacing: 4px;
+  line-height: 100px;
+}
+
+.menu{
+  float: right;
+  padding-right: 90px;
+}
+
+.menu a{
+  font-size: 14px;
+  margin-left: 30px;
+  line-height: 100px;
+  text-decoration: none;
+  color: black;
+}
+
+.about{
+  width: 50%;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.banner {
+  width: 100%;
+  height: auto;
+}
+
+.img-content{
+    float: left;
+}
+

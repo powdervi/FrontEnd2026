@@ -1,0 +1,65 @@
+
+.header {
+  background-color: red;
+  height: 200px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  color: white;
+  font-size: 100px;
+}
+
+.nav {
+  background-color: aqua;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  color: white;
+  font-size: 100px;
+  height: 120px;
+}
+
+.content {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+.left{
+    height: 800px;
+    border: 2px solid black;
+    display: flex;
+    flex: 3;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section{
+    background-color: yellow;
+    flex: 1;
+}
+
+.article{
+    background-color: orange;
+    flex:1;
+}
+
+.right{
+    height: 800px;
+    background-color: pink;
+    flex: 2;
+    border: 2px solid black;
+}
+
+.footer {
+  background-color: gray;
+  height: 200px;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  color: white;
+  font-size: 100px;
+  border: 2px solid black;
+}
